@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Irrigation | AgriSmart AI</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar"><a class="fw-bold text-decoration-none d-flex align-items-center gap-2 mb-3" href="dashboard.html"><span class="brand-mark"><i class="bi bi-leaf"></i></span>AgriSmart AI</a><nav class="nav flex-column"><a class="nav-link" href="dashboard.html"><i class="bi bi-speedometer2"></i>Dashboard</a><a class="nav-link" href="forecast.html"><i class="bi bi-cloud-sun"></i>Forecast</a><a class="nav-link" href="chatbot.html"><i class="bi bi-robot"></i>AI Chatbot</a><a class="nav-link" href="disease.html"><i class="bi bi-bug"></i>Disease Help</a><a class="nav-link active" href="irrigation.html"><i class="bi bi-moisture"></i>Irrigation</a><a class="nav-link" href="crops.html"><i class="bi bi-flower1"></i>Crops</a><a class="nav-link" href="analytics.html"><i class="bi bi-bar-chart"></i>Analytics</a></nav></aside>
+  <main class="main-panel">
+    <div class="topbar d-flex justify-content-between align-items-center"><strong>Smart Irrigation</strong><div class="d-flex gap-2"><button id="themeToggle" class="btn btn-ghost" type="button"></button><button class="btn btn-outline-danger" data-logout type="button"><i class="bi bi-box-arrow-right"></i></button></div></div>
+    <div class="row g-3">
+      <div class="col-lg-5"><form id="irrigationForm" class="page-band row g-3">
+        <div class="col-md-6"><label class="form-label">Crop</label><input class="form-control" name="crop" required></div>
+        <div class="col-md-6"><label class="form-label">Soil type</label><select class="form-select" name="soilType" required><option>Sandy</option><option>Clay</option><option>Loam</option><option>Silt</option></select></div>
+        <div class="col-12"><label class="form-label">Growth stage</label><select class="form-select" name="growthStage" required><option>Seedling</option><option>Vegetative</option><option>Flowering</option><option>Fruiting</option><option>Maturity</option></select></div>
+        <div class="col-md-4"><label class="form-label">Temp C</label><input id="temperature" class="form-control" type="number" value="32"></div>
+        <div class="col-md-4"><label class="form-label">Humidity %</label><input id="humidity" class="form-control" type="number" value="55"></div>
+        <div class="col-md-4"><label class="form-label">Rain %</label><input id="rainChance" class="form-control" type="number" value="20"></div>
+        <div class="col-12"><button class="btn btn-brand w-100" type="submit"><i class="bi bi-droplet me-2"></i>Generate Advice</button></div>
+      </form></div>
+      <div class="col-lg-7" id="irrigationResult"></div>
+    </div>
+  </main>
+</div>
+<script src="js/api.js"></script><script src="js/auth.js"></script><script src="js/irrigation.js"></script>
+</body>
+</html>

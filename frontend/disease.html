@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Disease Help | AgriSmart AI</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar"><a class="fw-bold text-decoration-none d-flex align-items-center gap-2 mb-3" href="dashboard.html"><span class="brand-mark"><i class="bi bi-leaf"></i></span>AgriSmart AI</a><nav class="nav flex-column"><a class="nav-link" href="dashboard.html"><i class="bi bi-speedometer2"></i>Dashboard</a><a class="nav-link" href="forecast.html"><i class="bi bi-cloud-sun"></i>Forecast</a><a class="nav-link" href="chatbot.html"><i class="bi bi-robot"></i>AI Chatbot</a><a class="nav-link active" href="disease.html"><i class="bi bi-bug"></i>Disease Help</a><a class="nav-link" href="irrigation.html"><i class="bi bi-moisture"></i>Irrigation</a><a class="nav-link" href="crops.html"><i class="bi bi-flower1"></i>Crops</a><a class="nav-link" href="analytics.html"><i class="bi bi-bar-chart"></i>Analytics</a></nav></aside>
+  <main class="main-panel">
+    <div class="topbar d-flex justify-content-between align-items-center"><strong>Disease Detection Help</strong><div class="d-flex gap-2"><button id="themeToggle" class="btn btn-ghost" type="button"></button><button class="btn btn-outline-danger" data-logout type="button"><i class="bi bi-box-arrow-right"></i></button></div></div>
+    <div class="alert alert-warning">This is advisory support, not a laboratory diagnosis.</div>
+    <div class="row g-3">
+      <div class="col-lg-5"><form id="diseaseForm" class="page-band">
+        <div class="mb-3"><label class="form-label">Crop name</label><input class="form-control" name="cropName" required></div>
+        <div class="mb-3"><label class="form-label">Symptoms</label><textarea class="form-control" name="symptoms" rows="5" required></textarea></div>
+        <div class="mb-3"><label class="form-label">Crop or leaf image</label><input id="image" class="form-control" name="image" type="file" accept="image/*"></div>
+        <button class="btn btn-brand w-100" type="submit"><i class="bi bi-search me-2"></i>Analyze</button>
+      </form></div>
+      <div class="col-lg-7"><img id="preview" class="upload-preview d-none mb-3" alt="Preview"><div id="diseaseResult"></div></div>
+    </div>
+  </main>
+</div>
+<script src="js/api.js"></script><script src="js/auth.js"></script><script src="js/disease.js"></script>
+</body>
+</html>
